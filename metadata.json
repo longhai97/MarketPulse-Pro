@@ -1,0 +1,5 @@
+{
+  "name": "Global Asset Insights Dashboard",
+  "description": "Real-time insights and news dashboard for stocks, securities, and cryptocurrencies using Google Search grounding.",
+  "requestFramePermissions": []
+}
